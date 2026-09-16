@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="description" content="Audrey Guevarra — Backend Operations & Revenue Systems Specialist. I help founders, agencies, coaches, and service businesses keep backend operations, CRM workflows, sales processes, launches, automations, and customer journeys clean, trackable, and reliable." />
-<title>Audrey Guevarra | Backend Operations & Revenue Systems Specialist</title>
+<meta name="description" content="Audrey Guevarra — Backend Operations & Systems Specialist. I help businesses keep backend operations, CRM systems, funnels, client workflows, automations, launches, and follow-ups clean and reliable — with 15 years of online work experience, including a 13-year QA background, behind every fix." />
+<title>Audrey Guevarra | Backend Operations & Systems Specialist</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
@@ -370,6 +370,71 @@ background: var(--accent-pale);
 padding: 4px 10px;
 border-radius: 999px;
 }
+/* ─── FEATURED TESTIMONIAL ───────────────────────────────────── */
+.featured-testimonial {
+background: var(--surface);
+border: 1px solid var(--line);
+border-left: 4px solid var(--accent);
+border-radius: var(--radius);
+padding: 40px 44px;
+margin-bottom: 24px;
+position: relative;
+}
+.featured-testimonial::before {
+content: '\201C';
+font-family: var(--ff-display);
+font-size: 5rem;
+color: var(--accent-pale);
+position: absolute;
+top: 14px; left: 24px;
+line-height: 1;
+}
+.featured-testimonial__label {
+font-size: 0.7rem;
+font-weight: 700;
+letter-spacing: 0.1em;
+text-transform: uppercase;
+color: var(--accent-warm);
+margin-bottom: 16px;
+display: block;
+}
+.featured-testimonial p {
+font-family: var(--ff-display);
+font-size: clamp(1.15rem, 2vw, 1.4rem);
+font-style: italic;
+color: var(--ink);
+line-height: 1.5;
+margin-bottom: 20px;
+position: relative;
+z-index: 1;
+}
+.featured-testimonial .testimonial-author { font-size: 0.85rem; }
+.new-testimonials-grid {
+display: grid;
+grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+gap: 20px;
+margin-bottom: 56px;
+}
+.new-testimonials-grid .testimonial-card p { font-size: 0.9rem; }
+.testimonial-result {
+margin-top: 14px;
+font-size: 0.82rem;
+font-weight: 600;
+color: var(--accent);
+background: var(--accent-pale);
+display: inline-block;
+padding: 5px 12px;
+border-radius: 4px;
+}
+.testimonials-subhead {
+font-size: 0.78rem;
+font-weight: 600;
+letter-spacing: 0.08em;
+text-transform: uppercase;
+color: var(--ink-muted);
+margin-bottom: 20px;
+display: block;
+}
 /* ─── APPROACH STRIP ─────────────────────────────────────────── */
 .approach-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 24px; }
 .approach-item { padding: 24px 0; border-top: 2px solid var(--accent); }
@@ -531,18 +596,18 @@ to { opacity: 1; transform: translateY(0); }
 <div class="container">
 <div class="hero-inner">
 <div>
-<p class="hero-eyebrow fade-up">Backend Operations · CRM &amp; Sales Ops · Launch &amp; Automation Support</p>
-<h1 class="fade-up fade-up-1">Backend Operations &amp; Revenue Systems Specialist</h1>
-<p class="hero-tagline fade-up fade-up-1">CRM · Workflow QA · Sales Ops · Launch Ops · Automation Support · SOPs</p>
+<p class="hero-eyebrow fade-up">Backend Operations · CRM &amp; Client Systems · Funnels · Payments · Automation · Launches</p>
+<h1 class="fade-up fade-up-1">Backend Operations &amp; Systems Specialist</h1>
+<p class="hero-tagline fade-up fade-up-1">CRM · Funnels · Client &amp; Payment Ops · Workflow QA · Automation · Launches · Onboarding/Offboarding · Outbound Email · Content Repurposing &amp; Nurture</p>
 <p class="hero-sub fade-up fade-up-2">
-I help founders, agencies, coaches, and service businesses keep backend operations, CRM workflows, sales processes, launches, automations, and customer journeys clean, trackable, and reliable — so leads, buyers, clients, tasks, and follow-ups don't fall through the cracks.
+I help businesses keep backend operations, CRM systems, funnels, client workflows, automations, payments, launches, and follow-ups clean and reliable — so leads, clients, tasks, and revenue opportunities don't fall through the cracks.
 </p>
 <p class="hero-audit-note fade-up fade-up-2">
-My work focuses on CRM cleanup, workflow QA, automation troubleshooting, launch support, client onboarding/offboarding, sales operations tracking, SOP documentation, and backend system audits — the quality-control layer between strategy and execution.
+My differentiator is a QA background: 15 years of online work experience, including 13 years in QA focused on accuracy, audits, compliance, SOPs, documentation, and structured execution — the quality-control layer between strategy and execution, across whatever platform the business runs on.
 </p>
 <p class="hero-note fade-up fade-up-3">
 📍 Philippines &nbsp;·&nbsp;
-<strong>14 years</strong> in operations &amp; backend support &nbsp;·&nbsp;
+<strong>15 years</strong> in operations, backend systems &amp; QA &nbsp;·&nbsp;
 Available for remote contract &amp; freelance roles
 </p>
 <div class="hero-actions fade-up fade-up-4">
@@ -559,12 +624,14 @@ Available for remote contract &amp; freelance roles
 <!-- ─── TRUST BAR ───────────────────────────────────────────────────── -->
 <div class="trust-bar">
 <div class="trust-bar-inner">
-<div class="trust-item"><div class="trust-dot"></div><span><strong>14 yrs</strong> Backend &amp; Operations Experience</span></div>
-<div class="trust-item"><div class="trust-dot"></div><span><strong>Outbound</strong> Apollo · NeverBounce · Instantly</span></div>
-<div class="trust-item"><div class="trust-dot"></div><span><strong>Launch Backend</strong> Kit · Zapier · Meta CAPI</span></div>
-<div class="trust-item"><div class="trust-dot"></div><span><strong>CRM</strong> GoHighLevel · Dubsado · ManyChat</span></div>
-<div class="trust-item"><div class="trust-dot"></div><span><strong>Sales Ops</strong> Onboarding · Contracts · Trackers</span></div>
-<div class="trust-item"><div class="trust-dot"></div><span><strong>Client Ops</strong> Trello · ClickUp · Slack</span></div>
+<div class="trust-item"><div class="trust-dot"></div><span><strong>15 yrs</strong> Operations &amp; QA Experience</span></div>
+<div class="trust-item"><div class="trust-dot"></div><span><strong>CRM &amp; Backend</strong> Cleanup, Pipelines, Data QA</span></div>
+<div class="trust-item"><div class="trust-dot"></div><span><strong>Funnels</strong> Landing Pages, Forms, Checkout QA</span></div>
+<div class="trust-item"><div class="trust-dot"></div><span><strong>Payments &amp; Accounts</strong> Monitoring, Mismatches, Records</span></div>
+<div class="trust-item"><div class="trust-dot"></div><span><strong>Automation</strong> Trigger, Tagging &amp; Workflow QA</span></div>
+<div class="trust-item"><div class="trust-dot"></div><span><strong>Launches</strong> Registration to Post-Purchase</span></div>
+<div class="trust-item"><div class="trust-dot"></div><span><strong>Onboarding/Offboarding</strong> Clients &amp; Team Access</span></div>
+<div class="trust-item"><div class="trust-dot"></div><span><strong>Content &amp; Nurture</strong> Repurposing, Follow-Up Emails</span></div>
 </div>
 </div>
 <!-- ─── ABOUT ───────────────────────────────────────────────────────── -->
@@ -576,16 +643,16 @@ Available for remote contract &amp; freelance roles
 <h2>The person behind the backend</h2>
 <div class="divider"></div>
 <p>
-I'm Audrey Guevarra, based in the Philippines, with 14 years of online work experience — including 13 years in QA, audits, accuracy, compliance, documentation, SOPs, backend operations, CRM and revenue systems, recruitment admin, outbound campaign operations, and automation support.
+I'm Audrey Guevarra, based in the Philippines, with 15 years of online work experience — including 13 years in QA focused on accuracy, audits, compliance, SOPs, documentation, and structured execution, plus 3+ years supporting backend operations, CRM systems, funnels, automations, outbound campaigns, launches, recruitment/admin workflows, payment tracking, client communication, content repurposing, email nurture, onboarding/offboarding, and sales/client operations. That QA background is my differentiator: it's the lens I bring to every backend system, not just a past job title.
 </p>
 <p>
-I help founders, agencies, coaches, and service businesses keep backend operations, CRM workflows, sales processes, launches, automations, and customer journeys clean, trackable, and reliable. I work best behind the scenes, where accuracy, structure, and follow-through actually matter.
+I help businesses keep backend operations, CRM systems, funnels, client workflows, automations, payments, launches, and follow-ups clean and reliable. My work spans backend operations, CRM systems, client workflows, funnel design and backend setup, payment and client-account monitoring, automation support, workflow QA, launches, outbound email operations, content repurposing, email nurture, sales/client operations, onboarding/offboarding, SOPs, documentation, reporting, and troubleshooting. I work best behind the scenes, where accuracy, structure, and follow-through actually matter.
 </p>
 <p>
-In practice, that means CRM cleanup, workflow QA, automation troubleshooting, launch support, client onboarding/offboarding, sales operations tracking, SOP documentation, and backend system audits — checking that leads are captured correctly, contacts are clean, tags and segments are accurate, buyer exclusions work, automations fire as intended, and tasks don't fall through the cracks.
+In practice, that means CRM cleanup, funnel and landing page QA, workflow and automation troubleshooting, launch backend support, client and team onboarding/offboarding, payment and account monitoring, sales operations tracking, SOP documentation, and backend system audits — checking that leads are captured correctly, contacts are clean, tags and segments are accurate, funnels and checkout flows work end to end, payments and account records match across systems, automations fire as intended, and tasks don't fall through the cracks.
 </p>
 <p>
-I'm not positioning myself as a senior automation architect or systems strategist. I'm the person who builds, maintains, tests, fixes, and documents the backend layer so it actually holds up — and who can be handed a messy system and bring it back to something reliable and trackable.
+I'm not positioning myself as a senior automation architect or systems strategist, and I'm not a generic all-around VA, content creator, or designer. I'm the person who builds, maintains, tests, fixes, and documents the backend layer so it actually holds up — comfortable stepping into different platforms, understanding how the pieces connect, and bringing a messy system back to something reliable and trackable.
 </p>
 <p>
 I work well asynchronously, with clear updates, organized documentation, and reliable follow-through across different time zones.
@@ -593,7 +660,7 @@ I work well asynchronously, with clear updates, organized documentation, and rel
 </div>
 <div>
 <div class="stat-box">
-<div class="stat-num">14</div>
+<div class="stat-num">15</div>
 <div class="stat-label">Years of Online Work Experience</div>
 </div>
 <div class="stat-box">
@@ -605,8 +672,8 @@ I work well asynchronously, with clear updates, organized documentation, and rel
 <div class="stat-label">Remote — Philippines-based</div>
 </div>
 <div class="stat-box" style="background:var(--accent-pale); border-color: transparent;">
-<div class="stat-num" style="font-size:1.1rem; color: var(--accent);">Backend Ops &amp; Revenue Systems</div>
-<div class="stat-label">CRM, sales ops, launch &amp; client ops support</div>
+<div class="stat-num" style="font-size:1.1rem; color: var(--accent);">Backend Ops &amp; Systems</div>
+<div class="stat-label">CRM, funnels, payments, automation, launch &amp; client ops support</div>
 </div>
 </div>
 </div>
@@ -653,126 +720,138 @@ Scope is defined per engagement based on what the audit surfaces. I keep deliver
 <span class="label">Services</span>
 <h2>What I support</h2>
 <div class="divider"></div>
-<p style="max-width:580px; margin-bottom:40px;">I support the backend layer of CRM workflows, sales operations, launches, outbound campaigns, and client operations — the quality-control work that keeps leads, buyers, and tasks moving without getting lost.</p>
+<p style="max-width:580px; margin-bottom:40px;">I support the backend layer of CRM systems, funnels, client workflows, payments, automations, launches, and outbound campaigns — the quality-control work that keeps leads, clients, and revenue opportunities from falling through the cracks.</p>
 <div class="services-grid">
 
 <div class="card card--accent">
 <span class="card__icon">🧩</span>
-<h3>Backend Operations &amp; Systems Support</h3>
-<p>I keep the operational layer of a business clean and easy to manage — the structure behind day-to-day execution.</p>
+<h3>CRM &amp; Backend Operations</h3>
+<p>I keep CRM records and the backend layer behind them clean, organized, and trustworthy — so reporting and follow-up hold up.</p>
 <ul style="margin:12px 0 14px 18px; font-size:0.88rem; color:var(--ink-soft); display:flex; flex-direction:column; gap:6px;">
-<li>Backend cleanup and reorganization</li>
-<li>Workflow and process mapping</li>
-<li>Task and process tracking</li>
-<li>Operational visibility for teams</li>
-<li>Async support across time zones</li>
-<li>System documentation</li>
-<li>Implementation support for new workflows</li>
+<li>CRM management and contact organization</li>
+<li>Pipeline setup and management</li>
+<li>Tag and segment cleanup</li>
+<li>Duplicate checks and data QA</li>
+<li>Reporting trackers and lifecycle logic</li>
+<li>Client tracking and backend visibility</li>
 </ul>
 <div class="tags">
-<span class="tag">Backend Ops</span>
-<span class="tag">Workflow Tracking</span>
-<span class="tag">Documentation</span>
-<span class="tag">Async Support</span>
+<span class="tag">CRM Management</span>
+<span class="tag">Pipelines</span>
+<span class="tag">Data QA</span>
+<span class="tag">Reporting</span>
 </div>
 </div>
 
 <div class="card card--accent">
-<span class="card__icon">📈</span>
-<h3>CRM, Revenue Systems &amp; Sales Operations</h3>
-<p>I keep CRM records, lead and buyer data, and sales pipelines clean and trustworthy — so reporting and follow-up hold up.</p>
+<span class="card__icon">🌐</span>
+<h3>Funnels, Landing Pages &amp; Workflow QA</h3>
+<p>I design and QA the backend of a funnel end to end, so every step from click to follow-up actually holds together.</p>
 <ul style="margin:12px 0 14px 18px; font-size:0.88rem; color:var(--ink-soft); display:flex; flex-direction:column; gap:6px;">
-<li>CRM cleanup and record accuracy</li>
-<li>Lead and buyer/client tracking</li>
-<li>Pipeline visibility and status updates</li>
-<li>Client onboarding/offboarding tracking</li>
-<li>Sales SOP preparation</li>
-<li>Follow-up visibility</li>
-<li>Contracts, invoices, and access coordination</li>
+<li>Funnel design and backend setup</li>
+<li>Landing pages, forms, and booking pages</li>
+<li>Checkout flows and thank-you pages</li>
+<li>Lead capture paths and email follow-ups</li>
+<li>Onboarding paths</li>
+<li>End-to-end testing</li>
 </ul>
 <div class="tags">
-<span class="tag">CRM Cleanup</span>
-<span class="tag">Pipeline Visibility</span>
-<span class="tag">Sales Ops</span>
-<span class="tag">GoHighLevel</span>
+<span class="tag">Funnel Setup</span>
+<span class="tag">Landing Pages</span>
+<span class="tag">Checkout QA</span>
+<span class="tag">Lead Capture</span>
+</div>
+</div>
+
+<div class="card card--accent">
+<span class="card__icon">💳</span>
+<h3>Client Account &amp; Payment Operations</h3>
+<p>I keep an eye on payments and account status across systems, so nothing overdue or mismatched sits unnoticed.</p>
+<ul style="margin:12px 0 14px 18px; font-size:0.88rem; color:var(--ink-soft); display:flex; flex-direction:column; gap:6px;">
+<li>Client payment tracking and account status</li>
+<li>Client communication and follow-ups</li>
+<li>Cross-checking records across systems like Stripe, ThriveCart, and HeyClients</li>
+<li>Identifying mismatches or overdue items</li>
+<li>Keeping client records and next steps up to date</li>
+</ul>
+<div class="tags">
+<span class="tag">Payment Tracking</span>
+<span class="tag">Account Monitoring</span>
+<span class="tag">Cross-Platform Checks</span>
+<span class="tag">Client Records</span>
+</div>
+</div>
+
+<div class="card card--accent">
+<span class="card__icon">🔑</span>
+<h3>Client &amp; Team Onboarding / Offboarding</h3>
+<p>Access, forms, contracts, and handoffs can get messy fast when ownership isn't clear — I keep each stage clean and accounted for.</p>
+<ul style="margin:12px 0 14px 18px; font-size:0.88rem; color:var(--ink-soft); display:flex; flex-direction:column; gap:6px;">
+<li>Onboarding and offboarding for clients and team members</li>
+<li>Access setup and removal</li>
+<li>Forms, contracts, and payment/invoice checks</li>
+<li>Internal handoffs and task setup</li>
+<li>Documentation and trackers</li>
+<li>Right people, right access, at each stage</li>
+</ul>
+<div class="tags">
+<span class="tag">Onboarding</span>
+<span class="tag">Offboarding</span>
+<span class="tag">Access Management</span>
+<span class="tag">Handoffs</span>
 </div>
 </div>
 
 <div class="card card--accent">
 <span class="card__icon">🤝</span>
-<h3>Sales Operations &amp; Client Onboarding Support</h3>
-<p>Client onboarding, offboarding, contracts, invoices, access setup, and sales SOP prep can get messy fast when ownership isn't clear.</p>
+<h3>Client Systems &amp; Sales Operations</h3>
+<p>Contracts, invoices, and follow-ups can get messy fast when ownership isn't clear — I keep the handoffs and trackers clean.</p>
 <ul style="margin:12px 0 14px 18px; font-size:0.88rem; color:var(--ink-soft); display:flex; flex-direction:column; gap:6px;">
-<li>Contracts and payment status tracking</li>
-<li>ClickUp folder setup from templates</li>
-<li>Slack client channel and access setup</li>
-<li>Onboarding emails and welcome messages</li>
-<li>Client file organization</li>
-<li>Lead tracker cleanup</li>
-<li>Offboarding deliverables preparation</li>
+<li>Client onboarding and offboarding</li>
+<li>Contracts, invoices, and reminders</li>
+<li>Handoffs and trackers</li>
+<li>Follow-ups and client workflow coordination</li>
+<li>Sales operations and process cleanup</li>
 </ul>
 <div class="tags">
-<span class="tag">Onboarding</span>
-<span class="tag">Offboarding</span>
-<span class="tag">Dubsado</span>
-<span class="tag">ClickUp</span>
+<span class="tag">Sales Ops</span>
+<span class="tag">Trackers</span>
+<span class="tag">Handoffs</span>
+<span class="tag">Process Cleanup</span>
 </div>
 </div>
 
 <div class="card card--accent">
 <span class="card__icon">🔍</span>
-<h3>Automation QA &amp; Workflow Troubleshooting</h3>
+<h3>Automation &amp; Workflow Support</h3>
 <p>I test automations the way a QA process should — tracing the full path so failures get caught before they cost leads or clients.</p>
 <ul style="margin:12px 0 14px 18px; font-size:0.88rem; color:var(--ink-soft); display:flex; flex-direction:column; gap:6px;">
-<li>Zapier / Make / n8n workflow testing</li>
-<li>Trigger → logic → action → tag/status checks</li>
-<li>Full user-journey testing</li>
-<li>Automation failure checks</li>
-<li>Tag and segment accuracy</li>
-<li>Broken workflow troubleshooting</li>
-<li>Platform handoff validation</li>
+<li>Trigger and action checks</li>
+<li>Tagging logic and sequence testing</li>
+<li>Platform handoffs</li>
+<li>Automation troubleshooting</li>
+<li>Root-cause analysis</li>
+<li>End-to-end workflow QA</li>
 </ul>
 <div class="tags">
-<span class="tag">Zapier</span>
 <span class="tag">Workflow QA</span>
-<span class="tag">Tag Accuracy</span>
+<span class="tag">Tagging Logic</span>
 <span class="tag">Troubleshooting</span>
-</div>
-</div>
-
-<div class="card card--accent">
-<span class="card__icon">🚀</span>
-<h3>Launch Operations &amp; Funnel Backend Support</h3>
-<p>Launches need more than emails and checkout links — the backend has to be tested before traffic comes in.</p>
-<ul style="margin:12px 0 14px 18px; font-size:0.88rem; color:var(--ink-soft); display:flex; flex-direction:column; gap:6px;">
-<li>Registration flow checks</li>
-<li>Checkout path testing</li>
-<li>Buyer tagging</li>
-<li>Reminder sequences</li>
-<li>Replay delivery</li>
-<li>Post-purchase access</li>
-<li>Audience exclusions</li>
-<li>Cross-platform handoffs</li>
-</ul>
-<div class="tags">
-<span class="tag">Launch QA</span>
-<span class="tag">Checkout Testing</span>
-<span class="tag">Buyer Tagging</span>
-<span class="tag">Cross-Platform</span>
+<span class="tag">Root-Cause Analysis</span>
 </div>
 </div>
 
 <div class="card card--accent">
 <span class="card__icon">📤</span>
-<h3>Outbound Email &amp; Lead Gen Operations</h3>
-<p>I support outbound email and lead generation systems from the backend by keeping contact data, CRM records, tags, sequences, deliverability checks, and campaign tracking clean and reliable.</p>
+<h3>Outbound Email Operations</h3>
+<p>I keep outbound lists, campaigns, and reporting clean and reliable, from sourcing through reply tracking.</p>
 <ul style="margin:12px 0 14px 18px; font-size:0.88rem; color:var(--ink-soft); display:flex; flex-direction:column; gap:6px;">
-<li>Lead sourcing and list building</li>
-<li>Apollo prospecting</li>
-<li>Lead QA and deduplication</li>
-<li>NeverBounce verification</li>
-<li>Suppression checks</li>
-<li>Bounce monitoring and deliverability risk flags</li>
+<li>Lead QA, list cleanup, and deduplication</li>
+<li>Verification and suppression lists</li>
+<li>Campaign uploads</li>
+<li>Deliverability monitoring and bounce checks</li>
+<li>Sequence QA and reply tracking</li>
+<li>Campaign reporting</li>
 </ul>
 <div class="tags">
 <span class="tag">Apollo</span>
@@ -783,42 +862,60 @@ Scope is defined per engagement based on what the audit surfaces. I keep deliver
 </div>
 
 <div class="card card--accent">
-<span class="card__icon">📊</span>
-<h3>Data QA, Reporting &amp; Backend Visibility</h3>
-<p>I help keep backend data clean and visible so teams can trust their reports, follow-ups, and next-step decisions.</p>
+<span class="card__icon">🔁</span>
+<h3>Content Repurposing &amp; Email Nurture</h3>
+<p>I repurpose existing posts, ideas, and long-form content into new posts, nurture emails, follow-up sequences, and supporting campaign content — while keeping messaging consistent across channels.</p>
 <ul style="margin:12px 0 14px 18px; font-size:0.88rem; color:var(--ink-soft); display:flex; flex-direction:column; gap:6px;">
-<li>CRM record checks</li>
-<li>Lead and client data cleanup</li>
-<li>Status and pipeline updates</li>
-<li>Reporting tracker support</li>
-<li>Duplicate and missing data checks</li>
-<li>Data mismatch flagging</li>
+<li>Repurposing posts and long-form content into new formats</li>
+<li>New social posts from existing material</li>
+<li>Nurture email sequences</li>
+<li>Follow-up sequences</li>
+<li>Supporting campaign content</li>
+<li>Consistent messaging across channels</li>
 </ul>
 <div class="tags">
-<span class="tag">CRM Data</span>
-<span class="tag">Reporting</span>
-<span class="tag">Trackers</span>
-<span class="tag">QA</span>
+<span class="tag">Content Repurposing</span>
+<span class="tag">Nurture Emails</span>
+<span class="tag">Follow-Up Sequences</span>
+<span class="tag">Messaging Consistency</span>
+</div>
+</div>
+
+<div class="card card--accent">
+<span class="card__icon">🚀</span>
+<h3>Launch Backend Support</h3>
+<p>Launches need more than emails and checkout links — the backend has to be tested before traffic comes in.</p>
+<ul style="margin:12px 0 14px 18px; font-size:0.88rem; color:var(--ink-soft); display:flex; flex-direction:column; gap:6px;">
+<li>Registration flows and checkout testing</li>
+<li>Buyer tagging and buyer exclusions</li>
+<li>Reminder and replay sequences</li>
+<li>Purchase tracking and post-purchase delivery</li>
+<li>Funnel testing</li>
+<li>Launch-readiness checks</li>
+</ul>
+<div class="tags">
+<span class="tag">Launch QA</span>
+<span class="tag">Buyer Tagging</span>
+<span class="tag">Checkout Testing</span>
+<span class="tag">Cross-Platform</span>
 </div>
 </div>
 
 <div class="card card--accent">
 <span class="card__icon">📝</span>
-<h3>SOPs &amp; Governance Documentation</h3>
+<h3>SOPs, Documentation &amp; QA</h3>
 <p>I turn messy or undocumented workflows into clear, repeatable steps — so the system doesn't rely on anyone's memory, including mine.</p>
 <ul style="margin:12px 0 14px 18px; font-size:0.88rem; color:var(--ink-soft); display:flex; flex-direction:column; gap:6px;">
-<li>SOP creation and updates</li>
-<li>Workflow documentation</li>
-<li>Backend audit notes</li>
-<li>Handoff references</li>
-<li>System risk logs</li>
-<li>Process cleanup priorities</li>
-<li>Clear owner/next-step documentation</li>
+<li>SOPs and workflow documentation</li>
+<li>Checklists</li>
+<li>Audit notes and root-cause notes</li>
+<li>Handoff guides and process cleanup</li>
+<li>Internal documentation</li>
 </ul>
 <div class="tags">
 <span class="tag">SOPs</span>
 <span class="tag">Documentation</span>
-<span class="tag">Handoff Notes</span>
+<span class="tag">Audit Notes</span>
 <span class="tag">Process QA</span>
 </div>
 </div>
@@ -832,18 +929,18 @@ Scope is defined per engagement based on what the audit surfaces. I keep deliver
 <span class="label">Systems Work</span>
 <h2>Backend systems I've worked on</h2>
 <div class="divider"></div>
-<p style="max-width:560px; margin-bottom:40px;">Examples of backend systems I've built, maintained, and QA'd across outbound operations, launches, CRM workflows, sales operations, and client operations.</p>
+<p style="max-width:560px; margin-bottom:40px;">Examples of backend systems I've built, maintained, and QA'd across outbound operations, launches, CRM workflows, funnels, payments, sales operations, and client operations — showing how I diagnose a problem, check it across platforms, and document the fix, not just which tools were involved.</p>
 <div class="grid-2">
 
 <div class="case-card">
 <div class="case-card__label">Outbound Operations</div>
 <h3>Outbound Campaign Operations for B2B Lead Generation</h3>
-<p>Turned raw prospect data into verified, deduplicated, upload-ready lead lists and monitored campaign health to protect deliverability.</p>
+<p>Diagnosed data-quality gaps in raw prospect lists — duplicates, unverifiable contacts, inconsistent sourcing — and rebuilt the intake process before they could damage sender reputation.</p>
 <ul style="margin:0 0 14px 18px; font-size:0.88rem; color:var(--ink-soft); display:flex; flex-direction:column; gap:6px;">
-<li>Built niche-specific lead lists using Apollo and other sources</li>
+<li>Sourced and built niche-specific lead lists, cross-checking multiple sources</li>
 <li>Cleaned, deduplicated, and verified contacts</li>
-<li>Uploaded leads into Instantly with proper campaign organization</li>
-<li>Monitored bounce behavior and flagged deliverability risks</li>
+<li>Organized campaign uploads and pacing</li>
+<li>Monitored bounce behavior and flagged deliverability risks early</li>
 <li>Recommended sourcing and pacing improvements</li>
 </ul>
 <div class="case-card__outcome">
@@ -860,13 +957,13 @@ Outcome: Clean, verified, outreach-ready lead lists, with deliverability risk fl
 <div class="case-card">
 <div class="case-card__label">Launch Backend Governance</div>
 <h3>Launch Backend Governance — TaysLuxe Academy</h3>
-<p>Supported backend operational stability for digital coaching launches, masterclasses, and digital product sales — covering buyer tracking, member access, customer journey visibility, and launch-critical automations.</p>
+<p>Diagnosed a fragmented, multi-platform launch backend for digital coaching launches, masterclasses, and product sales, then rebuilt visibility into buyer tracking, member access, and launch-critical automations before the gaps could cost a launch.</p>
 <ul style="margin:0 0 14px 18px; font-size:0.88rem; color:var(--ink-soft); display:flex; flex-direction:column; gap:6px;">
 <li>Audited fragmented backend systems and checked automation risks</li>
-<li>Validated Zapier workflows across connected platforms</li>
-<li>Managed Kit tags, segments, buyer exclusions, and lifecycle labels</li>
-<li>Tested ManyChat lead capture and Instagram trigger flows</li>
-<li>Checked checkout/product flows across Shopify, Stan, and Whop</li>
+<li>Validated automation workflows across connected platforms</li>
+<li>Managed tags, segments, buyer exclusions, and lifecycle labels</li>
+<li>Tested lead capture and social trigger flows</li>
+<li>Checked checkout and product flows across multiple platforms</li>
 <li>Documented system risks, workflow dependencies, and cleanup priorities</li>
 <li>Prioritized launch-critical stabilization before deeper rebuilds</li>
 </ul>
@@ -889,12 +986,12 @@ Outcome: Helped create clearer visibility across launch systems, reduced hidden 
 <div class="case-card">
 <div class="case-card__label">Sales Ops &amp; Onboarding</div>
 <h3>Sales Ops &amp; Client Onboarding System — Agency678</h3>
-<p>Supported backend sales operations, client onboarding/offboarding, sales team onboarding, contract/invoice tracking, access setup, client files, lead trackers, and SOP preparation.</p>
+<p>Diagnosed gaps in onboarding/offboarding handoffs across contracts, invoices, access, and files, then built the tracking and SOPs needed to close them for both clients and the sales team.</p>
 <ul style="margin:0 0 14px 18px; font-size:0.88rem; color:var(--ink-soft); display:flex; flex-direction:column; gap:6px;">
-<li>Set up Dubsado contracts and invoices and tracked payment status</li>
-<li>Duplicated and organized ClickUp client folders from templates</li>
-<li>Shared client-facing ClickUp items without exposing backend folders</li>
-<li>Set up Slack client channels and single-channel guest access</li>
+<li>Set up contracts and invoices and cross-checked payment status against records</li>
+<li>Duplicated and organized client folders from templates</li>
+<li>Shared client-facing items without exposing backend folders</li>
+<li>Set up client channels and single-channel guest access</li>
 <li>Prepared onboarding emails and welcome messages after access was ready</li>
 <li>Prepared offboarding files, lead tracker exports, and access removal coordination</li>
 <li>Supported sales team onboarding from hiring handoff through access provisioning</li>
@@ -915,11 +1012,11 @@ Outcome: Kept onboarding and offboarding workflows structured, reduced missed st
 <div class="case-card">
 <div class="case-card__label">CRM &amp; Funnel Ops</div>
 <h3>Coaching Funnel Backend Support</h3>
-<p>Set up and maintained lead capture flows from Instagram/Facebook into ManyChat, GoHighLevel, email follow-up, booking/onboarding, and Skool.</p>
+<p>Diagnosed drop-off points across a multi-platform funnel — social capture, CRM routing, email follow-up, booking, and community access — and fixed the routing gaps causing leads to go cold between steps.</p>
 <ul style="margin:0 0 14px 18px; font-size:0.88rem; color:var(--ink-soft); display:flex; flex-direction:column; gap:6px;">
-<li>Built or updated GoHighLevel landing and opt-in pages</li>
-<li>Supported ManyChat automation flows for social triggers</li>
-<li>Checked lead capture and CRM routing</li>
+<li>Built or updated landing and opt-in pages</li>
+<li>Supported automation flows for social triggers</li>
+<li>Checked lead capture and CRM routing end to end</li>
 <li>Updated email follow-up sequences</li>
 <li>Troubleshot forms, links, pages, and workflow issues</li>
 </ul>
@@ -941,10 +1038,46 @@ Outcome: Social leads moved cleanly from first contact through booking, onboardi
 <section id="testimonials" class="section">
 <div class="container">
 <span class="label">Client Feedback</span>
-<h2>Trusted for Backend Systems, Operations, and QA Work</h2>
+<h2>What Clients Say</h2>
 <div class="divider"></div>
-<p style="max-width:560px; margin-bottom:40px;">Feedback from clients and teams I've supported across backend cleanup, automation, client operations, QA, and documentation.</p>
+<p style="max-width:560px; margin-bottom:40px;">Feedback from clients and teams I've supported across backend cleanup, automation, client operations, QA, and documentation. Shared here without names or company details, at those clients' preference.</p>
 
+<div class="featured-testimonial">
+<span class="featured-testimonial__label">Featured — Agency Client</span>
+<p>She took a HeyClients lead who had booked just five hours and delivered so brilliantly that they signed onto a long-term retainer. Audrey manages nearly all of our biggest accounts, switches between more than most people could hold, and does it with a calm that's honestly the blueprint for how we do operations, customer service, and client delivery.</p>
+<div class="testimonial-author">Agency Client</div>
+</div>
+
+<div class="new-testimonials-grid">
+
+<div class="testimonial-card">
+<span class="testimonial-tag">Operations</span>
+<p>Love Audrey SO SO SO much — so lucky and grateful you brought her in. She's the best ops manager I've ever had.</p>
+<div class="testimonial-author">Operations Client</div>
+<div class="testimonial-result">Result: Client increased support to 40 hours for the month.</div>
+</div>
+
+<div class="testimonial-card">
+<span class="testimonial-tag">Client Feedback</span>
+<p>You're a wizard.</p>
+<div class="testimonial-author">Client</div>
+</div>
+
+<div class="testimonial-card">
+<span class="testimonial-tag">Client Feedback</span>
+<p>You are the angel I've been asking for! We will be unstoppable.</p>
+<div class="testimonial-author">Client</div>
+</div>
+
+<div class="testimonial-card">
+<span class="testimonial-tag">Client Feedback</span>
+<p>Audrey is AMAZING!! 😍</p>
+<div class="testimonial-author">Client</div>
+</div>
+
+</div>
+
+<span class="testimonials-subhead">More from clients &amp; teams I've worked with</span>
 <div class="testimonials-grid">
 
 <div class="testimonial-card">
@@ -1040,97 +1173,86 @@ Outcome: Social leads moved cleanly from first contact through booking, onboardi
 <span class="label">Tools</span>
 <h2>What I work in</h2>
 <div class="divider"></div>
-<p style="max-width:560px; margin-bottom:40px;">Tools I use regularly in client work, organized by function.</p>
+<p style="max-width:560px; margin-bottom:40px;">Tools I work in regularly, organized by function — the platform changes, the QA process behind it doesn't.</p>
 
 <div class="tools-group">
-<h3>CRM &amp; Funnels</h3>
+<h3>CRM, Client &amp; Sales Systems</h3>
 <div class="tools-tags">
-<span class="tag">GoHighLevel</span>
+<span class="tag">GoHighLevel / GHL</span>
 <span class="tag">LeadConnector</span>
-<span class="tag">Zoho</span>
-<span class="tag">Wix</span>
-</div>
-</div>
-
-<div class="tools-group">
-<h3>Client Ops &amp; Workflow Systems</h3>
-<div class="tools-tags">
-<span class="tag">Dubsado</span>
 <span class="tag">HeyClients</span>
-<span class="tag">GroupBoss</span>
-<span class="tag">Calendly</span>
-<span class="tag">Google Calendar</span>
-<span class="tag">Gmail</span>
-</div>
-</div>
-
-<div class="tools-group">
-<h3>Email &amp; Campaigns</h3>
-<div class="tools-tags">
-<span class="tag">Kit / ConvertKit</span>
-<span class="tag">Instantly</span>
-<span class="tag">beehiiv</span>
-<span class="tag">Apollo</span>
-<span class="tag">NeverBounce</span>
-</div>
-</div>
-
-<div class="tools-group">
-<h3>Automation &amp; Integrations</h3>
-<div class="tools-tags">
-<span class="tag">Zapier</span>
-<span class="tag">Make</span>
-<span class="tag">n8n</span>
-<span class="tag">ManyChat</span>
-<span class="tag">Webhooks</span>
-</div>
-</div>
-
-<div class="tools-group">
-<h3>Lead, Data &amp; Reporting</h3>
-<div class="tools-tags">
-<span class="tag">Google Sheets</span>
-<span class="tag">Google Drive</span>
-<span class="tag">Google Docs</span>
-<span class="tag">Airtable</span>
-<span class="tag">Supabase</span>
-<span class="tag">Stripe</span>
+<span class="tag">Dubsado</span>
+<span class="tag">Zoho</span>
 <span class="tag">Clio</span>
 </div>
 </div>
 
 <div class="tools-group">
-<h3>Ops &amp; Project Management</h3>
+<h3>Funnels, Websites, Courses &amp; Checkout</h3>
 <div class="tools-tags">
-<span class="tag">Trello</span>
-<span class="tag">Slack</span>
-<span class="tag">ClickUp</span>
-<span class="tag">Notion</span>
-<span class="tag">Asana</span>
-<span class="tag">Canva</span>
-</div>
-</div>
-
-<div class="tools-group">
-<h3>Launch, Community &amp; Checkout</h3>
-<div class="tools-tags">
-<span class="tag">Whop</span>
+<span class="tag">GHL</span>
+<span class="tag">Wix</span>
 <span class="tag">Stan</span>
 <span class="tag">Shopify</span>
-<span class="tag">Telegram</span>
-<span class="tag">Skool</span>
-<span class="tag">Zoom</span>
+<span class="tag">Kajabi</span>
+<span class="tag">ThriveCart</span>
+<span class="tag">Stripe</span>
 </div>
 </div>
 
 <div class="tools-group">
-<h3>Tracking &amp; Deliverability</h3>
+<h3>Community &amp; Membership Platforms</h3>
 <div class="tools-tags">
+<span class="tag">Circle</span>
+<span class="tag">Skool</span>
+<span class="tag">Whop</span>
+<span class="tag">Kajabi</span>
+</div>
+</div>
+
+<div class="tools-group">
+<h3>Automation &amp; Email Systems</h3>
+<div class="tools-tags">
+<span class="tag">Zapier</span>
+<span class="tag">Make</span>
+<span class="tag">n8n</span>
+<span class="tag">ManyChat</span>
+<span class="tag">Kit / ConvertKit</span>
+<span class="tag">AddEvent</span>
+<span class="tag">Whop</span>
+</div>
+</div>
+
+<div class="tools-group">
+<h3>Outbound Email &amp; Lead Generation</h3>
+<div class="tools-tags">
+<span class="tag">Apollo</span>
+<span class="tag">Instantly</span>
+<span class="tag">NeverBounce</span>
+</div>
+</div>
+
+<div class="tools-group">
+<h3>Project Management &amp; Operations</h3>
+<div class="tools-tags">
+<span class="tag">ClickUp</span>
+<span class="tag">Trello</span>
+<span class="tag">Asana</span>
+<span class="tag">Notion</span>
+<span class="tag">Slack</span>
+<span class="tag">Google Sheets</span>
+<span class="tag">Google Docs</span>
+<span class="tag">Google Drive</span>
+</div>
+</div>
+
+<div class="tools-group">
+<h3>Other Tools</h3>
+<div class="tools-tags">
+<span class="tag">GroupBoss</span>
+<span class="tag">Telegram</span>
+<span class="tag">Zoom</span>
 <span class="tag">Meta Events Manager</span>
-<span class="tag">CAPI Checks</span>
-<span class="tag">Deliverability Checks</span>
-<span class="tag">Bounce Monitoring</span>
-<span class="tag">Tag &amp; Segment QA</span>
 </div>
 </div>
 
@@ -1185,16 +1307,22 @@ Outcome: Social leads moved cleanly from first contact through booking, onboardi
 <div class="card" style="margin-bottom:14px;">
 <p style="font-size:0.92rem;">✦ &nbsp;Your backend has been patched together over time and nobody fully understands how it works anymore.</p>
 </div>
+<div class="card" style="margin-bottom:14px;">
+<p style="font-size:0.92rem;">✦ &nbsp;Client payments, invoices, or account status don't match across the systems you use to track them.</p>
+</div>
 </div>
 <div>
 <div class="card" style="margin-bottom:14px;">
 <p style="font-size:0.92rem;">✦ &nbsp;Your team lacks clear internal logic, ownership, or documentation for how the system is supposed to work.</p>
 </div>
 <div class="card" style="margin-bottom:14px;">
+<p style="font-size:0.92rem;">✦ &nbsp;Onboarding and offboarding for clients or team members is inconsistent, or access isn't cleaned up when it should be.</p>
+</div>
+<div class="card" style="margin-bottom:14px;">
 <p style="font-size:0.92rem;">✦ &nbsp;You need backend implementation support — someone who can execute cleanly without needing constant direction.</p>
 </div>
 <div class="card" style="margin-bottom:14px;">
-<p style="font-size:0.92rem;">✦ &nbsp;You're hiring for: Backend Ops Specialist, Automation Support, CRM Ops, Workflow QA, or Email Deliverability support.</p>
+<p style="font-size:0.92rem;">✦ &nbsp;You're hiring for: Backend Ops Specialist, CRM Ops, Payment/Account Ops, Onboarding &amp; Offboarding, Funnel/Launch Support, Automation or Workflow QA, or Email Deliverability support.</p>
 </div>
 </div>
 </div>
@@ -1212,7 +1340,8 @@ Outcome: Social leads moved cleanly from first contact through booking, onboardi
 <span class="tag">CRM Operations Specialist</span>
 <span class="tag">Marketing Operations Assistant</span>
 <span class="tag">Launch Operations Assistant</span>
-<span class="tag">Client Onboarding Specialist</span>
+<span class="tag">Client Onboarding &amp; Offboarding Specialist</span>
+<span class="tag">Client Account &amp; Payment Operations Specialist</span>
 <span class="tag">Workflow Specialist</span>
 <span class="tag">Automation QA Specialist</span>
 <span class="tag">Email Marketing Operations Assistant</span>
@@ -1271,13 +1400,16 @@ Outcome: Social leads moved cleanly from first contact through booking, onboardi
 <label for="subject">What do you need help with?</label>
 <select id="subject">
 <option value="">Select a service...</option>
-<option>Backend Operations &amp; Systems Support</option>
-<option>CRM, Revenue Systems &amp; Sales Operations</option>
-<option>Sales Operations &amp; Client Onboarding Support</option>
-<option>Automation QA &amp; Workflow Troubleshooting</option>
-<option>Launch Operations &amp; Funnel Backend Support</option>
-<option>Outbound Email &amp; Lead Gen Operations</option>
-<option>SOPs &amp; Governance Documentation</option>
+<option>CRM &amp; Backend Operations</option>
+<option>Funnels, Landing Pages &amp; Workflow QA</option>
+<option>Client Account &amp; Payment Operations</option>
+<option>Client &amp; Team Onboarding / Offboarding</option>
+<option>Client Systems &amp; Sales Operations</option>
+<option>Automation &amp; Workflow Support</option>
+<option>Outbound Email Operations</option>
+<option>Content Repurposing &amp; Email Nurture</option>
+<option>Launch Backend Support</option>
+<option>SOPs, Documentation &amp; QA</option>
 <option>Other / General Inquiry</option>
 </select>
 </div>
@@ -1316,18 +1448,20 @@ Outcome: Social leads moved cleanly from first contact through booking, onboardi
 </div>
 <div style="margin-top:32px; padding:20px; background: var(--accent-pale); border-radius: var(--radius);">
 <p style="font-size:0.85rem; color: var(--accent); font-weight:600; margin-bottom:6px;">Best for:</p>
-<p style="font-size:0.82rem; color: var(--accent);">CRM &amp; sales ops cleanup · Launch backend checks · Automation QA · Client onboarding systems</p>
+<p style="font-size:0.82rem; color: var(--accent);">CRM &amp; backend cleanup · Funnel &amp; landing page QA · Payment &amp; account monitoring · Launch backend checks · Automation QA · Client/team onboarding &amp; offboarding</p>
 <p style="font-size:0.78rem; color: var(--ink-muted); margin-top:10px;">Response within 24 hours. Philippines timezone (PHT / UTC+8).</p>
 </div>
 <div style="margin-top:20px; padding:20px; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);">
 <p style="font-size:0.8rem; font-weight:600; color:var(--ink-soft); margin-bottom:10px;">Open for:</p>
 <div style="display:flex; flex-wrap:wrap;">
 <span class="tag" style="margin-bottom:6px;">Backend Operations Specialist</span>
-<span class="tag" style="margin-bottom:6px;">Revenue &amp; Sales Operations</span>
-<span class="tag" style="margin-bottom:6px;">CRM Operations</span>
+<span class="tag" style="margin-bottom:6px;">CRM &amp; Sales Operations</span>
+<span class="tag" style="margin-bottom:6px;">Funnel &amp; Landing Page QA</span>
+<span class="tag" style="margin-bottom:6px;">Payment &amp; Account Operations</span>
 <span class="tag" style="margin-bottom:6px;">Launch Operations Support</span>
 <span class="tag" style="margin-bottom:6px;">Automation QA</span>
-<span class="tag" style="margin-bottom:6px;">Client Onboarding &amp; SOPs</span>
+<span class="tag" style="margin-bottom:6px;">Client/Team Onboarding &amp; Offboarding</span>
+<span class="tag" style="margin-bottom:6px;">SOPs &amp; Documentation</span>
 </div>
 </div>
 </div>
@@ -1337,7 +1471,7 @@ Outcome: Social leads moved cleanly from first contact through booking, onboardi
 <!-- ─── FOOTER ───────────────────────────────────────────────────────── -->
 <footer>
 <div class="footer-inner">
-<p>© 2026 Audrey Guevarra · Backend Operations &amp; Revenue Systems</p>
+<p>© 2026 Audrey Guevarra · Backend Operations &amp; Systems Specialist</p>
 <p>Philippines-based · Remote · yourvaaudrey@gmail.com</p>
 </div>
 </footer>
@@ -1377,4 +1511,3 @@ observer.observe(el);
 </script>
 </body>
 </html>
-
